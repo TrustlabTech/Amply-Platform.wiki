@@ -51,6 +51,14 @@ The Impact Claim Registry is a registry of prebuilt templates that define the at
 
 ## 4. JSON-LD Schema
 
+### 4.1. References
+[http://schema.org](http://schema.org)
+[http://schema.cnsnt.io](http://schema.cnsnt.io)
+[https://www.jamesdflynn.com/json-ld-schema-generator/](https://www.jamesdflynn.com/json-ld-schema-generator/)
+[https://www.schemaapp.com/tools/jsonld-schema-generator/](https://www.schemaapp.com/tools/jsonld-schema-generator/)
+[https://search.google.com/structured-data/testing-tool](https://search.google.com/structured-data/testing-tool)
+
+
 ## 5. Privacy Considerations
 
 ## 6. Device Fingerprinting Considerations
