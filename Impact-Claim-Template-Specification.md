@@ -21,7 +21,7 @@ The Impact Claim Template is used to add consistency to the data attributes that
 ### 1.1 Ecosystem Overview
 The Impact Claim ecosystem is made up of a number of different entities, but at it's core there are Funders, Service Providers and Evaluators. Funders fund the work needed to deliver on impact claims and require that these claims are evaluated to verify the impact has been delivered.  Service Providers deliver the impact, while Evaluators verify the impact, as claimed by the Service Provider of having been delivered, has actually be delivered. The data captured by the Service Provider that is need to verify the delivery of the impact is stored in an impact claim and the data that the Service Provider needs to capture so the impact claim can be verified is specified in an Impact Claim Template.
 
-
+![Impact Claim Ecosystem](https://github.com/TrustlabTech/Amply-Platform/blob/master/Use%20Cases.png)
 
 ### 1.2 What is an Impact Claim Template
 The impact Claim Template is a schema that defines the format of impact claims.  It is structured in a way that the impact claims created using the template can be measured, evaluated and queried in a manner that is consistent across the impact claim ecosystem. The Impact Claim Template format specifies sections that contain attributes that conform to widely used schemas from the likes of [Schema.org](http://www.schema.org). 
