@@ -21,7 +21,7 @@ The Impact Claim Template is used to add consistency to the data attributes that
 ### 1.1 Ecosystem Overview
 The Impact Claim ecosystem is made up of a number of different entities, but at it's core there are Funders, Service Providers and Evaluators. Funders fund the work needed to deliver on impact claims and require that these claims are evaluated to verify the impact has been delivered.  Service Providers deliver the impact, while Evaluators verify the impact, as claimed by the Service Provider of having been delivered, has actually be delivered. The data captured by the Service Provider that is need to verify the delivery of the impact is stored in an impact claim and the data that the Service Provider needs to capture so the impact claim can be verified is specified in an Impact Claim Template.
 
-![Impact Claim Ecosystem](https://github.com/TrustlabTech/Amply-Platform/blob/master/Use%20Cases.png)
+![Impact Claim Ecosystem](https://github.com/TrustlabTech/Amply-Platform/blob/master/images/Use%20Cases.png)
 
 ### 1.2 What is an Impact Claim Template
 The impact Claim Template is a schema that defines the format of impact claims.  It is structured in a way that the impact claims created using the template can be measured, evaluated and queried in a manner that is consistent across the impact claim ecosystem. The Impact Claim Template format specifies sections that contain attributes that conform to widely used schemas from the likes of [Schema.org](http://www.schema.org). 
@@ -38,7 +38,7 @@ The critical use cases for Impact Claim Templates are numerous, but the key usec
 * Validate Impact Claim data against an Impact Claim Template
 
 ## 2. Data Model and Relationships
-![High Level Object Model](https://github.com/TrustlabTech/Amply-Platform/blob/master/Template%20Object%20Model.png)
+![High Level Object Model](https://github.com/TrustlabTech/Amply-Platform/blob/master/images/Template%20Object%20Model.png)
 
 ## 3. Impact Claim Template Specification
 The Impact Claim Template is a plain text file that uses JSON-LD and schemas to structure the content of the impact claims that are capture using the template. All impact claims must conform to an impact claim template in order to work with the ixo protocols.  Any person or organization may create a new impact Claim Template and add it to the Impact Claim Registry, but it must follow the specifications outlined in this document.  Impact Claim Templates are signed and allocated a unique hash to ensure that users of the Impact Claim Template are using the correct template. 
