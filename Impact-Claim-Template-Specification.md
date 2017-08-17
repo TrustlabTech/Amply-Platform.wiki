@@ -38,6 +38,7 @@ The critical use cases for Impact Claim Templates are numerous, but the key usec
 * Validate Impact Claim data against an Impact Claim Template
 
 ## 2. Data Model and Relationships
+![High Level Object Model](https://github.com/TrustlabTech/Amply-Platform/blob/master/Template%20Object%20Model.png)
 
 ## 3. Impact Claim Template Specification
 The Impact Claim Template is a plain text file that uses JSON-LD and schemas to structure the content of the impact claims that are capture using the template. All impact claims must conform to an impact claim template in order to work with the ixo protocols.  Any person or organization may create a new impact Claim Template and add it to the Impact Claim Registry, but it must follow the specifications outlined in this document.  Impact Claim Templates are signed and allocated a unique hash to ensure that users of the Impact Claim Template are using the correct template. 
